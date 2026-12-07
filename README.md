@@ -15,17 +15,26 @@ Crie o arquivo `.env` dentro da pasta `backend` com o conteúdo abaixo. Ajuste o
 NODE_ENV=development
 PORT=4000
 CORS_ORIGIN=http://localhost:3000
+
 SQLSERVER_HOST=localhost
+
 SQLSERVER_PORT=1433
+
 SQLSERVER_DATABASE=SENAC_Intranet
+
 SQLSERVER_USER=seu_usuario
+
 SQLSERVER_PASSWORD=sua_senha
+
 JWT_ACCESS_SECRET=senha_segredo_de_acesso
+
 JWT_REFRESH_SECRET=senha_segredo_de_renovacao
 
 
 cd backend
+
 npm i
+
 npm run dev
 
 Acesse [localhost:4000/api/health](http://localhost:4000/api/health) para conferir a conexão com o banco.
@@ -39,7 +48,9 @@ VITE_API_BASE=http://localhost:4000
 Abra o outro terminal na pasta do projeto e execute:
 
 cd frontend
+
 npm i
+
 npm run dev
 
 Abra [localhost:3000](http://localhost:3000) no navegador. Para parar a aplicação, use `Ctrl+C` nos dois terminais.
