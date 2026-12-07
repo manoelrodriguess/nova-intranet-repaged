@@ -1,0 +1,292 @@
+##
+# You should look at the following URL's in order to grasp a solid understanding
+# of Nginx configuration files in order to fully unleash the power of Nginx.
+# https://www.nginx.com/resources/wiki/start/
+# https://www.nginx.com/resources/wiki/start/topics/tutorials/config_pitfalls/
+# https://wiki.debian.org/Nginx/DirectoryStructure
+#
+# In most cases, administrators will remove this file from sites-enabled/ and
+# leave it as reference inside of sites-available where it will continue to be
+# updated by the nginx packaging team.
+#
+# This file will automatically load configuration files provided by other
+# applications, such as Drupal or Wordpress. These applications will be made
+# available underneath a path with that package name, such as /drupal8.
+#
+# Please see /usr/share/doc/nginx-doc/examples/ for more detailed examples.
+##
+
+# Default server configuration
+#
+server {
+	listen 80 default_server;
+	listen [::]:80 default_server;
+	server_name _;
+
+	return 301 https://$host$request_uri;
+}
+
+server {	
+	listen 443 ssl default_server;
+	listen [::]:443 ssl default_server;
+
+	#ssl_certificate /etc/ssl/certs/certificate.crt;
+        ssl_certificate /etc/ssl/certs/fullchain.pem;
+	ssl_certificate_key /etc/ssl/private/private.key;
+        ssl_trusted_certificate /etc/ssl/certs/ca-bundle.crt;
+	root /var/www/html;
+
+	# Add index.php to the list if you are using PHP
+	index index.html index.htm index.nginx-debian.html;
+
+	server_name _;
+
+	location / {
+		proxy_pass http://localhost:3346/;
+	}
+
+#	location /storage/ {
+#		proxy_pass http://localhost:5003/;
+#	}
+
+location /storage/ {
+    proxy_pass http://localhost:5003/;
+    client_max_body_size 50M;
+
+    # Libera CORS total
+    add_header 'Access-Control-Allow-Origin' '*' always;
+    add_header 'Access-Control-Allow-Methods' 'GET, POST, PUT, DELETE, OPTIONS' always;
+    add_header 'Access-Control-Allow-Headers' '*' always;
+
+    # Trata requisições OPTIONS (preflight)
+    if ($request_method = OPTIONS) {
+        add_header 'Access-Control-Allow-Origin' '*' always;
+        add_header 'Access-Control-Allow-Methods' 'GET, POST, PUT, DELETE, OPTIONS' always;
+        add_header 'Access-Control-Allow-Headers' '*' always;
+        add_header 'Content-Length' 0;
+        add_header 'Content-Type' text/plain;
+        return 204;
+    }
+}
+
+	location /gerenciamentoveiculoshomologacao/ {
+		proxy_pass http://localhost:4004/;
+	}
+
+	location /congressomobile/ {
+		proxy_pass http://localhost:3353/;
+	}
+
+	location /contratoinstrutor/ {
+		proxy_pass http://localhost:3333/;
+	}
+
+	location /carbox/ {
+		proxy_pass http://localhost:8082/carbox/;
+	}
+
+	location /novo-site/ {
+		# First attempt to serve request as file, then
+		# as directory, then fall back to displaying a 404.
+		#try_files $uri $uri/ =404;
+		proxy_pass http://localhost:8080/;
+	}
+
+	location /tmdash/ {
+		proxy_pass http://localhost:3335/;
+	}
+
+	location /dockertestapplication/ {
+		proxy_pass http://localhost:4001/;
+	}	
+
+	location /taskmanager/ {
+		proxy_pass http://localhost:3354/;
+	}
+
+	location /scarbsig/ {
+		proxy_pass http://localhost:5052/;
+	}
+
+	location /spc/ {
+		proxy_pass http://localhost:3400/;
+	}
+	
+	location /provisionador/ {
+		proxy_pass http://localhost:3555/;
+	}
+
+	location /pagamento/ {
+		proxy_pass http://localhost:3336/;
+	}
+
+	location /taskmanagerglc/ {
+		proxy_pass http://localhost:3355/;
+	}
+
+	location /producaofaculdade/ {
+		proxy_pass http://localhost:3334/;
+	}
+
+	location /gerenciamentodebolsas/ {
+		proxy_pass http://localhost:3339/;
+	}
+
+	location /gerenciamentoveiculos/ {
+		proxy_pass http://localhost:4002/;
+	}
+
+	location /servicosgerais/ {
+		proxy_pass http://localhost:4003/;
+	}
+
+	location /llm/ {
+		proxy_pass http://localhost:11434/;
+	}
+
+        location /scarb/api/ {
+		proxy_pass http://localhost:5050/;
+		proxy_http_version 1.1;
+		proxy_set_header Upgrade $http_upgrade;
+		proxy_set_header Connection "upgrade";
+		proxy_set_header Host $host;
+		proxy_set_header X-Real-OP $remote_addr;
+	}
+
+	location /scarb/ {
+		proxy_pass http://localhost:3000/scarb/;
+	}
+
+	location /etiqueta/semana-s/ {
+		proxy_pass http://localhost:3005/etiqueta/semana-s/;
+	}
+
+	location /etiqueta/api/ {
+		proxy_pass http://localhost:5001/;
+	}
+
+	location /feiradeconfeitaria/ {
+		proxy_pass http://localhost:3006/feiradeconfeitaria/;
+	}
+
+	location /feiradeconfeitaria/api/ {
+		proxy_pass http://localhost:5002/;
+	}
+
+	location /congresso/ {
+		proxy_pass http://localhost:3002/congresso/;
+	}
+
+	location /congresso/api/ {
+		proxy_pass http://localhost:5051/;
+	}
+
+	#location /form/ {
+	#	proxy_pass http://localhost:5051/;
+	#}
+
+	#location / {
+	#	proxy_pass http://localhost:3003/;
+	#}
+
+	location /agent/ {
+		proxy_pass http://localhost:4000/agent/;
+	}
+
+	location /agent_api/ {
+		proxy_pass http://localhost:7000/;
+		proxy_http_version 1.1;
+		proxy_set_header Upgrade $http_upgrade;
+		proxy_set_header Connection "upgrade";
+		proxy_set_header Host $host;
+		proxy_set_header X-Real-OP $remote_addr;
+	}
+	
+	location /duda/ {
+		proxy_pass http://localhost:3003/duda/;
+	}
+	
+	location /dudaapi/ {
+		proxy_pass http://localhost:5053/;
+	}
+
+	location /duda_agent/ {
+		proxy_pass http://localhost:8001/;
+                proxy_http_version 1.1;
+                proxy_set_header Upgrade $http_upgrade;
+                proxy_set_header Connection "upgrade";
+                proxy_set_header Host $host;
+                proxy_set_header X-Real-OP $remote_addr;
+	}
+
+
+	location /cartaodoempresario/api/ {
+		proxy_pass http://localhost:5000/;
+	}
+
+	location /cartaodoempresario/ {
+		proxy_pass http://localhost:3004/cartaodoempresario/;
+	}
+
+	location /assistentedeensino/ {
+		proxy_pass http://localhost:8501/;
+		proxy_http_version 1.1;
+		proxy_set_header Upgrade $http_upgrade;
+		proxy_set_header Connection "upgrade";
+		proxy_set_header Host $host;
+		proxy_set_header X-Real-OP $remote_addr;
+		client_max_body_size 100M;
+	}
+
+	location /excelsig/ {
+		proxy_pass http://localhost:8502/;
+		proxy_http_version 1.1;
+                proxy_set_header Upgrade $http_upgrade;
+                proxy_set_header Connection "upgrade";
+                proxy_set_header Host $host;
+                proxy_set_header X-Real-OP $remote_addr;
+                client_max_body_size 100M;
+	}
+
+	#location /wiki/ {
+	#	proxy_pass http://localhost:8080/;
+	#}
+
+	# pass PHP scripts to FastCGI server
+	#
+	#location ~ \.php$ {
+	#	include snippets/fastcgi-php.conf;
+	#
+	#	# With php-fpm (or other unix sockets):
+	#	fastcgi_pass unix:/var/run/php/php7.4-fpm.sock;
+	#	# With php-cgi (or other tcp sockets):
+	#	fastcgi_pass 127.0.0.1:9000;
+	#}
+
+	# deny access to .htaccess files, if Apache's document root
+	# concurs with nginx's one
+	#
+	#location ~ /\.ht {
+	#	deny all;
+	#}
+}
+
+
+# Virtual Host configuration for example.com
+#
+# You can move that to a different file under sites-available/ and symlink that
+# to sites-enabled/ to enable it.
+#
+#server {
+#	listen 80;
+#	listen [::]:80;
+#
+#	server_name example.com;
+#
+#	root /var/www/example.com;
+#	index index.html;
+#
+#	location / {
+#		try_files $uri $uri/ =404;
+#	}
+#}

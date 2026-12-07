@@ -1,0 +1,2198 @@
+[
+  {
+    "id": "1",
+    "setor": "CEP-Serra Talhada",
+    "nome": "SECRETARIA 03(SERRA)",
+    "ramal": "92350"
+  },
+  {
+    "id": "2",
+    "setor": "CEP-Serra Talhada",
+    "nome": "Gerencia Serra Talhada",
+    "ramal": "92351"
+  },
+  {
+    "id": "3",
+    "setor": "CEP-Serra Talhada",
+    "nome": "Coordenação Pedagógica 01(SERRA)",
+    "ramal": "92352"
+  },
+  {
+    "id": "4",
+    "setor": "CEP-Serra Talhada",
+    "nome": "Financeiro Tatianne",
+    "ramal": "92353"
+  },
+  {
+    "id": "5",
+    "setor": "CEP-Serra Talhada",
+    "nome": "Coordenação Pedagógica",
+    "ramal": "92354"
+  },
+  {
+    "id": "6",
+    "setor": "CEP-Serra Talhada",
+    "nome": "Coordenação Pedagógica",
+    "ramal": "92355"
+  },
+  {
+    "id": "7",
+    "setor": "CEP-Serra Talhada",
+    "nome": "Coordenação Pedagógica",
+    "ramal": "92356"
+  },
+  {
+    "id": "8",
+    "setor": "CEP-Serra Talhada",
+    "nome": "Coordenação Estagiário",
+    "ramal": "92357"
+  },
+  {
+    "id": "9",
+    "setor": "CEP-Serra Talhada",
+    "nome": "Secretaria - Ana Célia",
+    "ramal": "92358"
+  },
+  {
+    "id": "10",
+    "setor": "CEP-Serra Talhada",
+    "nome": "CAS-Serra Talhada",
+    "ramal": "92359"
+  },
+  {
+    "id": "11",
+    "setor": "CEP-Serra Talhada",
+    "nome": "Secretaria -Analista Comercial",
+    "ramal": "92361"
+  },
+  {
+    "id": "12",
+    "setor": "CEP-Serra Talhada",
+    "nome": "Sala Docentes",
+    "ramal": "92362"
+  },
+  {
+    "id": "13",
+    "setor": "CEP-Serra Talhada",
+    "nome": "Biblioteca Serra Talhada",
+    "ramal": "92364"
+  },
+  {
+    "id": "14",
+    "setor": "CEP-Serra Talhada",
+    "nome": "CAS - Serra Talhada",
+    "ramal": "92365"
+  },
+  {
+    "id": "15",
+    "setor": "CEP-Serra Talhada",
+    "nome": "Assistente Operacional - Assistente Operacional - Adeilson",
+    "ramal": "92360"
+  },
+  {
+    "id": "16",
+    "setor": "CEP - SERRA TALHADA",
+    "nome": "Coordenadoria Pedagógica 01",
+    "ramal": "92352"
+  },
+  {
+    "id": "17",
+    "setor": "CEP - SERRA TALHADA",
+    "nome": "Coordenadoria Pedagógica 02",
+    "ramal": "92356"
+  },
+  {
+    "id": "18",
+    "setor": "CEP - SERRA TALHADA",
+    "nome": "Coordenadoria Posto - Candice Teixeira",
+    "ramal": "92351"
+  },
+  {
+    "id": "19",
+    "setor": "CEP - SERRA TALHADA",
+    "nome": "Secretaria 01",
+    "ramal": "92353"
+  },
+  {
+    "id": "20",
+    "setor": "CEP - SERRA TALHADA",
+    "nome": "Secretaria 02",
+    "ramal": "92354"
+  },
+  {
+    "id": "21",
+    "setor": "CEP - SERRA TALHADA",
+    "nome": "Secretaria 03",
+    "ramal": "92350"
+  },
+  {
+    "id": "22",
+    "setor": "DAF",
+    "nome": "Contratos - Carla Dourado",
+    "ramal": "6713"
+  },
+  {
+    "id": "23",
+    "setor": "DAF",
+    "nome": "Contratos - Silvana Melo",
+    "ramal": "6736"
+  },
+  {
+    "id": "24",
+    "setor": "DAF",
+    "nome": "Coordenadoria de Contratos - Valeria Rocha",
+    "ramal": "6789"
+  },
+  {
+    "id": "25",
+    "setor": "DAF",
+    "nome": "CPL - Ana Paula Sales",
+    "ramal": "2026"
+  },
+  {
+    "id": "26",
+    "setor": "DAF",
+    "nome": "Diretoria - Jose Neto",
+    "ramal": "6642"
+  },
+  {
+    "id": "27",
+    "setor": "DAF",
+    "nome": "Protocolo - Cristiane Lobo",
+    "ramal": "6763"
+  },
+  {
+    "id": "28",
+    "setor": "DAF",
+    "nome": "Secretaria - Luciana Riva",
+    "ramal": "6612"
+  },
+  {
+    "id": "29",
+    "setor": "DEP",
+    "nome": "Patricia Caldas -Wagner",
+    "ramal": "5810"
+  },
+  {
+    "id": "30",
+    "setor": "DEP",
+    "nome": "Maryellen - Roseane",
+    "ramal": "6755"
+  },
+  {
+    "id": "31",
+    "setor": "DEP",
+    "nome": "Analista Pedagogico - Maria Carolina",
+    "ramal": "2062"
+  },
+  {
+    "id": "32",
+    "setor": "DEP",
+    "nome": "Analista Pedagogico - Cassia",
+    "ramal": "2061"
+  },
+  {
+    "id": "33",
+    "setor": "DEP",
+    "nome": "Analista Pedagogico - DEP",
+    "ramal": "2048"
+  },
+  {
+    "id": "34",
+    "setor": "DEP",
+    "nome": "Analista Pedagogico - Isabel Vieira",
+    "ramal": "6781"
+  },
+  {
+    "id": "35",
+    "setor": "DEP",
+    "nome": "Analista tecnico - Marcia Miranda",
+    "ramal": "6629"
+  },
+  {
+    "id": "36",
+    "setor": "DEP",
+    "nome": "Analistas Educacionais - Cecilia - Gertrudes",
+    "ramal": "2059"
+  },
+  {
+    "id": "37",
+    "setor": "DEP",
+    "nome": "Apoio Administrativo - Lucia",
+    "ramal": "6632"
+  },
+  {
+    "id": "38",
+    "setor": "DEP",
+    "nome": "Atendimento - Dora - Alessandra - Ana Paula",
+    "ramal": "6712"
+  },
+  {
+    "id": "39",
+    "setor": "DEP",
+    "nome": "Biblioteca - Kelly Samara",
+    "ramal": "6711"
+  },
+  {
+    "id": "40",
+    "setor": "DEP",
+    "nome": "COPEG - Eduardo Barreto",
+    "ramal": "6718"
+  },
+  {
+    "id": "41",
+    "setor": "DEP",
+    "nome": "COPEG - Marineide - Eliana",
+    "ramal": "6745"
+  },
+  {
+    "id": "42",
+    "setor": "DEP",
+    "nome": "Diretoria - Eliezio",
+    "ramal": "6625"
+  },
+  {
+    "id": "43",
+    "setor": "DEP",
+    "nome": "EAD - DEP",
+    "ramal": "6783"
+  },
+  {
+    "id": "44",
+    "setor": "DEP",
+    "nome": "Gerencia - Betania Paiva",
+    "ramal": "6659"
+  },
+  {
+    "id": "45",
+    "setor": "DEP",
+    "nome": "Gerncia Regional Acadmica - Marcella Galvúo",
+    "ramal": "6670"
+  },
+  {
+    "id": "46",
+    "setor": "DEP",
+    "nome": "Processos Administrativos - DEP",
+    "ramal": "2050"
+  },
+  {
+    "id": "47",
+    "setor": "DEP",
+    "nome": "Recursos Didíticos - Micheline - Suelen",
+    "ramal": "2051"
+  },
+  {
+    "id": "48",
+    "setor": "DEP",
+    "nome": "Sala de Multimádia - Elizangela - Dilma",
+    "ramal": "6776"
+  },
+  {
+    "id": "49",
+    "setor": "DEP",
+    "nome": "Secretaria - Bethe",
+    "ramal": "6626"
+  },
+  {
+    "id": "50",
+    "setor": "DPE",
+    "nome": "Analista - Rafaela Campos",
+    "ramal": "6668"
+  },
+  {
+    "id": "51",
+    "setor": "DPE",
+    "nome": "Apoio Têcnico - Erick",
+    "ramal": "6786"
+  },
+  {
+    "id": "52",
+    "setor": "DPE",
+    "nome": "Apoio Têcnico - Brena",
+    "ramal": "6787"
+  },
+  {
+    "id": "53",
+    "setor": "DPE",
+    "nome": "CAS - Atendimento Matrácula - Marcos Nery",
+    "ramal": "6744"
+  },
+  {
+    "id": "54",
+    "setor": "DPE",
+    "nome": "CAS - Atendimento Matrácula - Patricia Ney - Jefferson Oliveira",
+    "ramal": "6819"
+  },
+  {
+    "id": "55",
+    "setor": "DPE",
+    "nome": "CAS - Atendimento Matrácula - Patricia Ney",
+    "ramal": "6733"
+  },
+  {
+    "id": "56",
+    "setor": "DPE",
+    "nome": "CAS - Atendimento Unidades/Empresas - CAS",
+    "ramal": "6731"
+  },
+  {
+    "id": "57",
+    "setor": "DPE",
+    "nome": "CAS - Atendimento Unidades/Empresas - Izabel Maia",
+    "ramal": "6735"
+  },
+  {
+    "id": "58",
+    "setor": "DPE",
+    "nome": "CAS - Coordenadoria - Liliane Oliveira",
+    "ramal": "6770"
+  },
+  {
+    "id": "59",
+    "setor": "DPE",
+    "nome": "CAS - Telefonistas - Elayne -Emerson",
+    "ramal": "6666"
+  },
+  {
+    "id": "60",
+    "setor": "DPE",
+    "nome": "CAS - Telefonistas - Luiza Pessoa",
+    "ramal": "6600"
+  },
+  {
+    "id": "61",
+    "setor": "DPE",
+    "nome": "CAS - Telemarketing - Cybelle",
+    "ramal": "6728"
+  },
+  {
+    "id": "62",
+    "setor": "DPE",
+    "nome": "CAS - Telemarketing - Camila - Flaviana",
+    "ramal": "6729"
+  },
+  {
+    "id": "63",
+    "setor": "DPE",
+    "nome": "CAS - Telemarketing - Eraldo",
+    "ramal": "6730"
+  },
+  {
+    "id": "64",
+    "setor": "DPE",
+    "nome": "Coordenadoria de Projetos - Viviane Cerqueira",
+    "ramal": "6788"
+  },
+  {
+    "id": "65",
+    "setor": "DPE",
+    "nome": "Coordenadoria Senac M│vel - Joselma Chaves",
+    "ramal": "6782"
+  },
+  {
+    "id": "66",
+    "setor": "DPE",
+    "nome": "Diretoria - Maria Goretti",
+    "ramal": "6609"
+  },
+  {
+    "id": "67",
+    "setor": "DPE",
+    "nome": "Relacoes Internacionais - Peggy",
+    "ramal": "6646"
+  },
+  {
+    "id": "68",
+    "setor": "DPE",
+    "nome": "Secretaria - Aline Galdino",
+    "ramal": "6610"
+  },
+  {
+    "id": "69",
+    "setor": "DR",
+    "nome": "Assessoria - Evelyn",
+    "ramal": "5849"
+  },
+  {
+    "id": "70",
+    "setor": "DR",
+    "nome": "Assessoria de Inovaçúo - Ana Helmann",
+    "ramal": "5833"
+  },
+  {
+    "id": "71",
+    "setor": "DR",
+    "nome": "Controladoria - Thiago Antonio",
+    "ramal": "5842"
+  },
+  {
+    "id": "72",
+    "setor": "DR",
+    "nome": "Controladoria - Herman Dantas",
+    "ramal": "6611"
+  },
+  {
+    "id": "73",
+    "setor": "DR",
+    "nome": "Controladoria - Bernadete Leitúo",
+    "ramal": "6767"
+  },
+  {
+    "id": "74",
+    "setor": "DR",
+    "nome": "Copa - Maria Jose",
+    "ramal": "6604"
+  },
+  {
+    "id": "75",
+    "setor": "DR",
+    "nome": "Direcao Regional - Regivan",
+    "ramal": "6690"
+  },
+  {
+    "id": "76",
+    "setor": "DR",
+    "nome": "Ouvidoria - Ricardo Pontes",
+    "ramal": "5805"
+  },
+  {
+    "id": "77",
+    "setor": "DR",
+    "nome": "Presidencia - Bernardo Peixoto",
+    "ramal": "6601"
+  },
+  {
+    "id": "78",
+    "setor": "DR",
+    "nome": "Secretaria DR - Josiani Pedrosa",
+    "ramal": "6603"
+  },
+  {
+    "id": "79",
+    "setor": "DR",
+    "nome": "Secretaria Presidencia - Juliana",
+    "ramal": "6743"
+  },
+  {
+    "id": "80",
+    "setor": "Faculdade",
+    "nome": "Ameliara Miranda",
+    "ramal": "5845"
+  },
+  {
+    "id": "81",
+    "setor": "Faculdade",
+    "nome": "Analista Faculdade - Leilane",
+    "ramal": "6748"
+  },
+  {
+    "id": "82",
+    "setor": "Faculdade",
+    "nome": "Apoio Gerencia - Bertran-Clark",
+    "ramal": "6671"
+  },
+  {
+    "id": "83",
+    "setor": "Faculdade",
+    "nome": "Assessoria Faculdade - Michele Pinheiro",
+    "ramal": "6622"
+  },
+  {
+    "id": "84",
+    "setor": "Faculdade",
+    "nome": "Auditorio - Faculdade - Auditorio - Faculdade",
+    "ramal": "6630"
+  },
+  {
+    "id": "85",
+    "setor": "Faculdade",
+    "nome": "Central Vestibular - CAS 1 Faculdade",
+    "ramal": "2081"
+  },
+  {
+    "id": "86",
+    "setor": "Faculdade",
+    "nome": "Central Vestibular - CAS 2 Faculdade",
+    "ramal": "2082"
+  },
+  {
+    "id": "87",
+    "setor": "Faculdade",
+    "nome": "Central Vestibular - CAS 3 Faculdade",
+    "ramal": "2083"
+  },
+  {
+    "id": "88",
+    "setor": "Faculdade",
+    "nome": "Coordenação Acadmica - Adriana /Andressa /Daniela/Robson",
+    "ramal": "6665"
+  },
+  {
+    "id": "89",
+    "setor": "Faculdade",
+    "nome": "Coordenação - Michele Pinheiro",
+    "ramal": "6649"
+  },
+  {
+    "id": "90",
+    "setor": "Faculdade",
+    "nome": "Diretoria - Fabia Alves",
+    "ramal": "6667"
+  },
+  {
+    "id": "91",
+    "setor": "Faculdade",
+    "nome": "Gerente Acadmico de Educaçúo Superior - Gerncia Acadmica da Faculdade Marco Antonio",
+    "ramal": "6694"
+  },
+  {
+    "id": "92",
+    "setor": "Faculdade",
+    "nome": "Gestúo Ensino Superior - Gerncia Acadmica da Faculdade Marco Antonio",
+    "ramal": "2085"
+  },
+  {
+    "id": "93",
+    "setor": "Faculdade",
+    "nome": "Recepcao - Portaria Faculdade",
+    "ramal": "5819"
+  },
+  {
+    "id": "94",
+    "setor": "Faculdade",
+    "nome": "Sala dos Monitores - Alana / Giovani",
+    "ramal": "6627"
+  },
+  {
+    "id": "95",
+    "setor": "Faculdade",
+    "nome": "Salao de Eventos - Eventos",
+    "ramal": "6639"
+  },
+  {
+    "id": "96",
+    "setor": "Faculdade",
+    "nome": "Secretaria Direcao - Gabriel Santana",
+    "ramal": "6669"
+  },
+  {
+    "id": "97",
+    "setor": "Faculdade",
+    "nome": "Secretaria Educacional - Elizóngela - Suany",
+    "ramal": "6655"
+  },
+  {
+    "id": "98",
+    "setor": "Faculdade",
+    "nome": "Secretaria Educacional - Sara",
+    "ramal": "6756"
+  },
+  {
+    "id": "99",
+    "setor": "Faculdade",
+    "nome": "Secretaria Educacional - Aleyn Bruno",
+    "ramal": "6758"
+  },
+  {
+    "id": "100",
+    "setor": "Faculdade",
+    "nome": "Secretaria Educacional - Edinalva",
+    "ramal": "6795"
+  },
+  {
+    "id": "101",
+    "setor": "Faculdade",
+    "nome": "Secretaria Educacional - 8┬║ andar - Ivalda Barbosa - Walter",
+    "ramal": "6794"
+  },
+  {
+    "id": "102",
+    "setor": "GCF",
+    "nome": "Caixa Lanchonete - Caixa Lanchonete",
+    "ramal": "6751"
+  },
+  {
+    "id": "103",
+    "setor": "GCF",
+    "nome": "Caixa Restaurante - Caixa Restaurante",
+    "ramal": "6734"
+  },
+  {
+    "id": "104",
+    "setor": "GCF",
+    "nome": "Carteira Fiscal - Marta",
+    "ramal": "6774"
+  },
+  {
+    "id": "105",
+    "setor": "GCF",
+    "nome": "Contabilidade - Joyce",
+    "ramal": "6684"
+  },
+  {
+    "id": "106",
+    "setor": "GCF",
+    "nome": "Contabilidade - Clecio",
+    "ramal": "6624"
+  },
+  {
+    "id": "107",
+    "setor": "GCF",
+    "nome": "Contabilidade - Hildo",
+    "ramal": "6616"
+  },
+  {
+    "id": "108",
+    "setor": "GCF",
+    "nome": "Contas a Pagar - Nathalie",
+    "ramal": "5848"
+  },
+  {
+    "id": "109",
+    "setor": "GCF",
+    "nome": "Contas a Pagar - Elaine - Sandra",
+    "ramal": "6621"
+  },
+  {
+    "id": "110",
+    "setor": "GCF",
+    "nome": "Contas a Pagar - Sandra",
+    "ramal": "6664"
+  },
+  {
+    "id": "111",
+    "setor": "GCF",
+    "nome": "Contas a receber - Jisele Ara║jo",
+    "ramal": "6719"
+  },
+  {
+    "id": "112",
+    "setor": "GCF",
+    "nome": "Contas a receber - Marilia",
+    "ramal": "6720"
+  },
+  {
+    "id": "113",
+    "setor": "GCF",
+    "nome": "Coordenadoria de Contabilidade - Regina",
+    "ramal": "6623"
+  },
+  {
+    "id": "114",
+    "setor": "GCF",
+    "nome": "Coordenadoria Financeira - Telma",
+    "ramal": "6620"
+  },
+  {
+    "id": "115",
+    "setor": "GCF",
+    "nome": "Gerncia - Katia Cristina",
+    "ramal": "6618"
+  },
+  {
+    "id": "116",
+    "setor": "GCF",
+    "nome": "Patrimonio - Dario",
+    "ramal": "5817"
+  },
+  {
+    "id": "117",
+    "setor": "GCF",
+    "nome": "Tesouraria - Jarilene",
+    "ramal": "6619"
+  },
+  {
+    "id": "118",
+    "setor": "GCF",
+    "nome": "Tesouraria - apoio - Josiane Santos",
+    "ramal": "6746"
+  },
+  {
+    "id": "119",
+    "setor": "GECOM",
+    "nome": "Gerncia - Eduardo Freire",
+    "ramal": "6661"
+  },
+  {
+    "id": "120",
+    "setor": "GECOM",
+    "nome": "Sala Analistas - Luiz Fernandes",
+    "ramal": "6605"
+  },
+  {
+    "id": "121",
+    "setor": "GECOM",
+    "nome": "Sala Analistas - Hiram Penaforte",
+    "ramal": "6606"
+  },
+  {
+    "id": "122",
+    "setor": "GECOM",
+    "nome": "Sala Analistas - Audrey",
+    "ramal": "6784"
+  },
+  {
+    "id": "123",
+    "setor": "GERCOM",
+    "nome": "Auditorio - Pelopidas Soares - Audit│rio Roberto Regnier",
+    "ramal": "6677"
+  },
+  {
+    "id": "124",
+    "setor": "GERCOM",
+    "nome": "GERCOM - Claudia",
+    "ramal": "6675"
+  },
+  {
+    "id": "125",
+    "setor": "GERCOM",
+    "nome": "GERCOM - Sala Gercom",
+    "ramal": "6676"
+  },
+  {
+    "id": "126",
+    "setor": "GERCOM",
+    "nome": "GERCOM - Natalia",
+    "ramal": "6662"
+  },
+  {
+    "id": "127",
+    "setor": "GERCOM",
+    "nome": "GERCOM - Victor",
+    "ramal": "6765"
+  },
+  {
+    "id": "128",
+    "setor": "GERCOM",
+    "nome": "Sala da Gercom - Luciana Torreao",
+    "ramal": "6778"
+  },
+  {
+    "id": "129",
+    "setor": "GERCOM",
+    "nome": "Sala da Gercom - Marta Samico",
+    "ramal": "6747"
+  },
+  {
+    "id": "130",
+    "setor": "GERCOM",
+    "nome": "Sala da Gercom - Luciano",
+    "ramal": "6752"
+  },
+  {
+    "id": "131",
+    "setor": "GERCOM",
+    "nome": "Sala da Gercom - Marcia",
+    "ramal": "6753"
+  },
+  {
+    "id": "132",
+    "setor": "GERCOM",
+    "nome": "Sala da Gercom - Brehner Paiva",
+    "ramal": "6754"
+  },
+  {
+    "id": "133",
+    "setor": "GERCOM",
+    "nome": "Sala da Gercom - Heloisa",
+    "ramal": "6738"
+  },
+  {
+    "id": "134",
+    "setor": "GERCOM",
+    "nome": "Salao P3 - Pelopidas Soares - Salao de Eventos do P3",
+    "ramal": "6796"
+  },
+  {
+    "id": "135",
+    "setor": "GLC",
+    "nome": "Almoxarifado A&B - Erica Gomes - Simone",
+    "ramal": "6696"
+  },
+  {
+    "id": "136",
+    "setor": "GLC",
+    "nome": "Almoxarifado A&B - Edson - Jailton - Moacir",
+    "ramal": "5808"
+  },
+  {
+    "id": "137",
+    "setor": "GLC",
+    "nome": "Almoxarifado A&B - Simone",
+    "ramal": "2043"
+  },
+  {
+    "id": "138",
+    "setor": "GLC",
+    "nome": "Almoxarifado Sede - Rudy - Erick",
+    "ramal": "2039"
+  },
+  {
+    "id": "139",
+    "setor": "GLC",
+    "nome": "Almoxarifado Sede - Erica Golcalves",
+    "ramal": "2040"
+  },
+  {
+    "id": "140",
+    "setor": "GLC",
+    "nome": "Compras - Jarcilane",
+    "ramal": "2003"
+  },
+  {
+    "id": "141",
+    "setor": "GLC",
+    "nome": "Compras - Jonathan Henrique",
+    "ramal": "2004"
+  },
+  {
+    "id": "142",
+    "setor": "GLC",
+    "nome": "Compras - Vivian",
+    "ramal": "2005"
+  },
+  {
+    "id": "143",
+    "setor": "GLC",
+    "nome": "Compras - Allan",
+    "ramal": "2006"
+  },
+  {
+    "id": "144",
+    "setor": "GLC",
+    "nome": "Compras - Junio Brito",
+    "ramal": "2007"
+  },
+  {
+    "id": "145",
+    "setor": "GLC",
+    "nome": "Compras - Cirlene",
+    "ramal": "2008"
+  },
+  {
+    "id": "146",
+    "setor": "GLC",
+    "nome": "Compras - Cristina - Cirlene",
+    "ramal": "2009"
+  },
+  {
+    "id": "147",
+    "setor": "GLC",
+    "nome": "Compras - Bernadete",
+    "ramal": "2012"
+  },
+  {
+    "id": "148",
+    "setor": "GLC",
+    "nome": "Compras - Luana",
+    "ramal": "2013"
+  },
+  {
+    "id": "149",
+    "setor": "GLC",
+    "nome": "Compras - Gabriela Fontoura",
+    "ramal": "2014"
+  },
+  {
+    "id": "150",
+    "setor": "GLC",
+    "nome": "Compras - Ana Carla",
+    "ramal": "2015"
+  },
+  {
+    "id": "151",
+    "setor": "GLC",
+    "nome": "Compras - Daniele Ferreira",
+    "ramal": "2095"
+  },
+  {
+    "id": "152",
+    "setor": "GLC",
+    "nome": "Compras - Ilane Vieira",
+    "ramal": "2096"
+  },
+  {
+    "id": "153",
+    "setor": "GLC",
+    "nome": "Compras - Silveres",
+    "ramal": "2064"
+  },
+  {
+    "id": "154",
+    "setor": "GLC",
+    "nome": "Compras - ION",
+    "ramal": "6643"
+  },
+  {
+    "id": "155",
+    "setor": "GLC",
+    "nome": "Coordenadoria de Compras - LIzziane",
+    "ramal": "2097"
+  },
+  {
+    "id": "156",
+    "setor": "GLC",
+    "nome": "CPL - Aline Cristina",
+    "ramal": "2018"
+  },
+  {
+    "id": "157",
+    "setor": "GLC",
+    "nome": "CPL - Aline",
+    "ramal": "2019"
+  },
+  {
+    "id": "158",
+    "setor": "GLC",
+    "nome": "CPL - Eduardo Nunes",
+    "ramal": "2020"
+  },
+  {
+    "id": "159",
+    "setor": "GLC",
+    "nome": "CPL - Fernanda",
+    "ramal": "2021"
+  },
+  {
+    "id": "160",
+    "setor": "GLC",
+    "nome": "CPL - sala licitacao - Licitacao",
+    "ramal": "6773"
+  },
+  {
+    "id": "161",
+    "setor": "GLC",
+    "nome": "Gerncia - Tatiana Nascimento",
+    "ramal": "6760"
+  },
+  {
+    "id": "162",
+    "setor": "GLC",
+    "nome": "Licitaçúo - Antonio",
+    "ramal": "2058"
+  },
+  {
+    "id": "163",
+    "setor": "GLC",
+    "nome": "LicitaçÁes - Enauri",
+    "ramal": "5841"
+  },
+  {
+    "id": "164",
+    "setor": "GLC",
+    "nome": "Suprimentos - Adriana Guedes",
+    "ramal": "2016"
+  },
+  {
+    "id": "165",
+    "setor": "GLC",
+    "nome": "Suprimentos - Nathaly - Hendrick",
+    "ramal": "2017"
+  },
+  {
+    "id": "166",
+    "setor": "GOA",
+    "nome": "Faculdade - Bruno Leonardo",
+    "ramal": "6793"
+  },
+  {
+    "id": "167",
+    "setor": "GOA",
+    "nome": "Gerncia Operacional Administrativa - Silvio Artur",
+    "ramal": "6633"
+  },
+  {
+    "id": "168",
+    "setor": "GOI",
+    "nome": "Gerncia - Nivaldo Carvalho",
+    "ramal": "6653"
+  },
+  {
+    "id": "169",
+    "setor": "GPG",
+    "nome": "Administrativo - Roberto",
+    "ramal": "6615"
+  },
+  {
+    "id": "170",
+    "setor": "GPG",
+    "nome": "Gerncia - Janaisa Sobral",
+    "ramal": "6614"
+  },
+  {
+    "id": "171",
+    "setor": "GPG",
+    "nome": "Orcamento - Simone",
+    "ramal": "6608"
+  },
+  {
+    "id": "172",
+    "setor": "GPG",
+    "nome": "Producao - Ana Lucia",
+    "ramal": "6660"
+  },
+  {
+    "id": "173",
+    "setor": "GRH",
+    "nome": "Lidiane - Daniel",
+    "ramal": "6742"
+  },
+  {
+    "id": "174",
+    "setor": "GRH",
+    "nome": "Coordenadoria de Desenvolvimento de Pessoas - Tafinis",
+    "ramal": "6637"
+  },
+  {
+    "id": "175",
+    "setor": "GRH",
+    "nome": "Coordenadoria de Pessoas - Gabriela",
+    "ramal": "6634"
+  },
+  {
+    "id": "176",
+    "setor": "GRH",
+    "nome": "Coordenadoria de Pessoas - Eliel - Daniel",
+    "ramal": "2093"
+  },
+  {
+    "id": "177",
+    "setor": "GRH",
+    "nome": "Departamento de Pessoal - Ruthianne Lima",
+    "ramal": "5803"
+  },
+  {
+    "id": "178",
+    "setor": "GRH",
+    "nome": "Departamento de Pessoal - Felipe Luna",
+    "ramal": "5804"
+  },
+  {
+    "id": "179",
+    "setor": "GRH",
+    "nome": "Departamento de Pessoal - Geysa",
+    "ramal": "5806"
+  },
+  {
+    "id": "180",
+    "setor": "GRH",
+    "nome": "Departamento de Pessoal - Eliane Araujo",
+    "ramal": "5807"
+  },
+  {
+    "id": "181",
+    "setor": "GRH",
+    "nome": "Departamento de Pessoal - Allyadson Santos",
+    "ramal": "6638"
+  },
+  {
+    "id": "182",
+    "setor": "GRH",
+    "nome": "Departamento de Pessoal - Eliane Iraci",
+    "ramal": "6640"
+  },
+  {
+    "id": "183",
+    "setor": "GRH",
+    "nome": "Departamento de Pessoal - Gleyce Silva",
+    "ramal": "6641"
+  },
+  {
+    "id": "184",
+    "setor": "GRH",
+    "nome": "Departamento de Pessoal - Aparecida",
+    "ramal": "6636"
+  },
+  {
+    "id": "185",
+    "setor": "GRH",
+    "nome": "Departamento de Pessoal - Mirani",
+    "ramal": "6607"
+  },
+  {
+    "id": "186",
+    "setor": "GRH",
+    "nome": "Gerncia - Joan Gomes",
+    "ramal": "6635"
+  },
+  {
+    "id": "187",
+    "setor": "GRH",
+    "nome": "Medicina do Trabalho - Marco Gonçalves",
+    "ramal": "6749"
+  },
+  {
+    "id": "188",
+    "setor": "GRH",
+    "nome": "Recursos Humanos - Rodrigo Nascimento",
+    "ramal": "6759"
+  },
+  {
+    "id": "189",
+    "setor": "GRH",
+    "nome": "Recursos Humanos - Maria Eduarda",
+    "ramal": "6737"
+  },
+  {
+    "id": "190",
+    "setor": "GRH",
+    "nome": "Recursos Humanos - Glaucia",
+    "ramal": "6678"
+  },
+  {
+    "id": "191",
+    "setor": "GRH",
+    "nome": "RelaçÁes Humanas - Marlise",
+    "ramal": "5820"
+  },
+  {
+    "id": "192",
+    "setor": "GRH",
+    "nome": "Segurança do trabalho - Sergio Belarmino",
+    "ramal": "6741"
+  },
+  {
+    "id": "193",
+    "setor": "GSI",
+    "nome": "Angela",
+    "ramal": "2052"
+  },
+  {
+    "id": "194",
+    "setor": "GSI",
+    "nome": "ADM - Carla Leal - GSI",
+    "ramal": "5838"
+  },
+  {
+    "id": "195",
+    "setor": "GSI",
+    "nome": "Administrativo - Edson-Ana-Djaildo",
+    "ramal": "6672"
+  },
+  {
+    "id": "196",
+    "setor": "GSI",
+    "nome": "Arquitetura - Claudia Carvalho",
+    "ramal": "2028"
+  },
+  {
+    "id": "197",
+    "setor": "GSI",
+    "nome": "Arquitetura - Adriana Lisboa",
+    "ramal": "2029"
+  },
+  {
+    "id": "198",
+    "setor": "GSI",
+    "nome": "Coordenação - Carine",
+    "ramal": "2033"
+  },
+  {
+    "id": "199",
+    "setor": "GSI",
+    "nome": "Coordenação - Petrucia",
+    "ramal": "2067"
+  },
+  {
+    "id": "200",
+    "setor": "GSI",
+    "nome": "Coordenadoria de Manutencao - Lucas",
+    "ramal": "5802"
+  },
+  {
+    "id": "201",
+    "setor": "GSI",
+    "nome": "Coordenadoria de Servicos - Edson",
+    "ramal": "2041"
+  },
+  {
+    "id": "202",
+    "setor": "GSI",
+    "nome": "Coordenadoria de Servicos - Djaildo",
+    "ramal": "2042"
+  },
+  {
+    "id": "203",
+    "setor": "GSI",
+    "nome": "Gerncia - Ana Claudia",
+    "ramal": "6771"
+  },
+  {
+    "id": "204",
+    "setor": "GSI",
+    "nome": "Manutençúo - Gabriel Vilela",
+    "ramal": "2086"
+  },
+  {
+    "id": "205",
+    "setor": "GSI",
+    "nome": "Manutençúo - Karen Miranda",
+    "ramal": "2087"
+  },
+  {
+    "id": "206",
+    "setor": "GSI",
+    "nome": "Patrim┤nio - Jairo - Sandro",
+    "ramal": "6689"
+  },
+  {
+    "id": "207",
+    "setor": "GSI",
+    "nome": "Refrigeracao - Caze - Cicero - Rodrigo - Saulo",
+    "ramal": "6682"
+  },
+  {
+    "id": "208",
+    "setor": "GSJD",
+    "nome": "Contratos - Luiza",
+    "ramal": "6648"
+  },
+  {
+    "id": "209",
+    "setor": "GSJD",
+    "nome": "Contratos - Isabel - GSJD",
+    "ramal": "2091"
+  },
+  {
+    "id": "210",
+    "setor": "GSJD",
+    "nome": "Contratos - Luciana Araujo",
+    "ramal": "2066"
+  },
+  {
+    "id": "211",
+    "setor": "GSJD",
+    "nome": "Contratos - Herta",
+    "ramal": "2063"
+  },
+  {
+    "id": "212",
+    "setor": "GSJD",
+    "nome": "Contratos - Ivan",
+    "ramal": "6762"
+  },
+  {
+    "id": "213",
+    "setor": "GSJD",
+    "nome": "Coordenação - Alexsandra Jordúo",
+    "ramal": "5827"
+  },
+  {
+    "id": "214",
+    "setor": "GST - Gerencia",
+    "nome": "Gerncia - Paula",
+    "ramal": "2031"
+  },
+  {
+    "id": "215",
+    "setor": "GST - Gerencia",
+    "nome": "Portaria Anchieta - Portaria",
+    "ramal": "5818"
+  },
+  {
+    "id": "216",
+    "setor": "GST - Gerencia",
+    "nome": "Portaria Pelopidas Soares - Luciano - Marivaldo",
+    "ramal": "6656"
+  },
+  {
+    "id": "217",
+    "setor": "GST - Gerencia",
+    "nome": "Portaria Rodrigues Maia - Tiberio",
+    "ramal": "6658"
+  },
+  {
+    "id": "218",
+    "setor": "GST - Gerencia",
+    "nome": "Portaria Theophilo Braga - Marivaldo - Alex",
+    "ramal": "6657"
+  },
+  {
+    "id": "219",
+    "setor": "GST - Gerencia",
+    "nome": "Portaria UHT - Alex",
+    "ramal": "6701"
+  },
+  {
+    "id": "220",
+    "setor": "GST - Gerencia",
+    "nome": "Portaria UIP - Uedson - Luciano",
+    "ramal": "6687"
+  },
+  {
+    "id": "221",
+    "setor": "GST - Gerencia",
+    "nome": "Sala Motoristas - Carlos - Junior - Joaquim",
+    "ramal": "6727"
+  },
+  {
+    "id": "222",
+    "setor": "GTI",
+    "nome": "Mitchel",
+    "ramal": "2068"
+  },
+  {
+    "id": "223",
+    "setor": "GTI",
+    "nome": "Coordenadoria de Infraestrutura e Suporte - Andre Jar",
+    "ramal": "5813"
+  },
+  {
+    "id": "224",
+    "setor": "GTI",
+    "nome": "Coordenadoria de Infraestrutura e Suporte - Joao Lobo",
+    "ramal": "2036"
+  },
+  {
+    "id": "225",
+    "setor": "GTI",
+    "nome": "Coordenadoria de Infraestrutura e Suporte - Andersson",
+    "ramal": "2000"
+  },
+  {
+    "id": "226",
+    "setor": "GTI",
+    "nome": "Coordenadoria de Infraestrutura e Suporte - Alexandre - Ricardo",
+    "ramal": "2001"
+  },
+  {
+    "id": "227",
+    "setor": "GTI",
+    "nome": "Coordenadoria de Software - Alvaro",
+    "ramal": "2023"
+  },
+  {
+    "id": "228",
+    "setor": "GTI",
+    "nome": "Coordenadoria de Software - Marcio Roberto",
+    "ramal": "2024"
+  },
+  {
+    "id": "229",
+    "setor": "GTI",
+    "nome": "Coordenadoria Infra - GTI - Teste",
+    "ramal": "6663"
+  },
+  {
+    "id": "230",
+    "setor": "GTI",
+    "nome": "Coordenadoria Sistemas - Marcio Higo",
+    "ramal": "6680"
+  },
+  {
+    "id": "231",
+    "setor": "GTI",
+    "nome": "Gerncia - Graça Bezerra",
+    "ramal": "5812"
+  },
+  {
+    "id": "232",
+    "setor": "GTI",
+    "nome": "Tecnico - Estagiário GTI",
+    "ramal": "2049"
+  },
+  {
+    "id": "233",
+    "setor": "ICT",
+    "nome": "Coordenação - ICT",
+    "ramal": "5829"
+  },
+  {
+    "id": "234",
+    "setor": "ICT",
+    "nome": "Gerente - Ernani- ICT",
+    "ramal": "5830"
+  },
+  {
+    "id": "235",
+    "setor": "ICT",
+    "nome": "Portaria ICT - Portaria CETII",
+    "ramal": "5828"
+  },
+  {
+    "id": "236",
+    "setor": "ICT",
+    "nome": "Secretaria - Ana Catarina",
+    "ramal": "5831"
+  },
+  {
+    "id": "237",
+    "setor": "MEDIOTEC",
+    "nome": "Caixa - Caixa Mediotec",
+    "ramal": "6698"
+  },
+  {
+    "id": "238",
+    "setor": "MEDIOTEC",
+    "nome": "Coordenação - Cristina - Pedro",
+    "ramal": "6707"
+  },
+  {
+    "id": "239",
+    "setor": "MEDIOTEC",
+    "nome": "Coordenação Pedag│gica - Romerita",
+    "ramal": "5822"
+  },
+  {
+    "id": "240",
+    "setor": "MEDIOTEC",
+    "nome": "Gerncia - Carlos Eduardo",
+    "ramal": "6650"
+  },
+  {
+    "id": "241",
+    "setor": "MEDIOTEC",
+    "nome": "Monitor - Josias - Mediotec",
+    "ramal": "2002"
+  },
+  {
+    "id": "242",
+    "setor": "MEDIOTEC",
+    "nome": "Secretaria - Carlos Meira",
+    "ramal": "5823"
+  },
+  {
+    "id": "243",
+    "setor": "MEDIOTEC",
+    "nome": "Secretaria - Miqueas",
+    "ramal": "5839"
+  },
+  {
+    "id": "244",
+    "setor": "MEDIOTEC",
+    "nome": "Secretaria - Adriana Regina",
+    "ramal": "5836"
+  },
+  {
+    "id": "245",
+    "setor": "Presidencia",
+    "nome": "Presidencia - Assessoria Juridica -Fecomercio",
+    "ramal": "6732"
+  },
+  {
+    "id": "246",
+    "setor": "UEP - RECIFE",
+    "nome": "Coordenação - Giovanna Gioia (Coordenadora - CEP Recife)",
+    "ramal": "5800"
+  },
+  {
+    "id": "247",
+    "setor": "UEP - RECIFE",
+    "nome": "Coordenação - Rosemere Coutinho",
+    "ramal": "6790"
+  },
+  {
+    "id": "248",
+    "setor": "UEP - RECIFE",
+    "nome": "Coordenação - Aprendizagem",
+    "ramal": "6764"
+  },
+  {
+    "id": "249",
+    "setor": "UEP - RECIFE",
+    "nome": "Coordenação - Maurivane Wanderley",
+    "ramal": "5801"
+  },
+  {
+    "id": "250",
+    "setor": "UEP - RECIFE",
+    "nome": "Gerncia - Viviane Cordeiro",
+    "ramal": "6706"
+  },
+  {
+    "id": "251",
+    "setor": "UEP - RECIFE",
+    "nome": "Secretaria - Edianez Figueiredo",
+    "ramal": "6722"
+  },
+  {
+    "id": "252",
+    "setor": "UEP - RECIFE",
+    "nome": "Secretaria - Eliane Silva",
+    "ramal": "6723"
+  },
+  {
+    "id": "253",
+    "setor": "UEP - RECIFE",
+    "nome": "Secretaria - Vanessa Monteiro",
+    "ramal": "6683"
+  },
+  {
+    "id": "254",
+    "setor": "UEP - RECIFE",
+    "nome": "Secretaria - Josê Inaldo",
+    "ramal": "6651"
+  },
+  {
+    "id": "255",
+    "setor": "UEP - RECIFE",
+    "nome": "Secretaria - Ana Carolina",
+    "ramal": "6775"
+  },
+  {
+    "id": "256",
+    "setor": "CEP - CARUARU",
+    "nome": "Almoxarifado",
+    "ramal": "78258"
+  },
+  {
+    "id": "257",
+    "setor": "CEP - CARUARU",
+    "nome": "Biblioteca",
+    "ramal": "78263"
+  },
+  {
+    "id": "258",
+    "setor": "CEP - CARUARU",
+    "nome": "CAS 01",
+    "ramal": "78259"
+  },
+  {
+    "id": "259",
+    "setor": "CEP - CARUARU",
+    "nome": "CAS 02",
+    "ramal": "78260"
+  },
+  {
+    "id": "260",
+    "setor": "CEP - CARUARU",
+    "nome": "Compras",
+    "ramal": "78257"
+  },
+  {
+    "id": "261",
+    "setor": "CEP - CARUARU",
+    "nome": "Coordenadoria 01",
+    "ramal": "78252"
+  },
+  {
+    "id": "262",
+    "setor": "CEP - CARUARU",
+    "nome": "Coordenadoria 02",
+    "ramal": "78253"
+  },
+  {
+    "id": "263",
+    "setor": "CEP - CARUARU",
+    "nome": "Coordenadoria Faculdade",
+    "ramal": "78254"
+  },
+  {
+    "id": "264",
+    "setor": "CEP - CARUARU",
+    "nome": "Coordenadoria Faculdade Moda",
+    "ramal": "78270"
+  },
+  {
+    "id": "265",
+    "setor": "CEP - CARUARU",
+    "nome": "Gerncia - Michelliny Rodrigues",
+    "ramal": "78251"
+  },
+  {
+    "id": "266",
+    "setor": "CEP - CARUARU",
+    "nome": "Gerncia - CECON - Sálvia Suzarte",
+    "ramal": "78265"
+  },
+  {
+    "id": "267",
+    "setor": "CEP - CARUARU",
+    "nome": "Portaria",
+    "ramal": "78264"
+  },
+  {
+    "id": "268",
+    "setor": "CEP - CARUARU",
+    "nome": "Sala Analista - CECON",
+    "ramal": "78266"
+  },
+  {
+    "id": "269",
+    "setor": "CEP - CARUARU",
+    "nome": "Sala Analista RH",
+    "ramal": "78267"
+  },
+  {
+    "id": "270",
+    "setor": "CEP - CARUARU",
+    "nome": "Secretaria Faculdade",
+    "ramal": "78261"
+  },
+  {
+    "id": "271",
+    "setor": "CEP - CARUARU",
+    "nome": "Tesouraria",
+    "ramal": "78256"
+  },
+  {
+    "id": "272",
+    "setor": "CEP - GARANHUNS",
+    "nome": "Almoxarifado - Almoxarifado",
+    "ramal": "42712"
+  },
+  {
+    "id": "273",
+    "setor": "UEP-G",
+    "nome": "Almoxarifado Garanhuns - Almoxarifado -Garanhuns",
+    "ramal": "42712"
+  },
+  {
+    "id": "274",
+    "setor": "UEP-G",
+    "nome": "Biblioteca - Biblioteca CEP Garanhuns - Maria Augusta",
+    "ramal": "42710"
+  },
+  {
+    "id": "275",
+    "setor": "CEP - GARANHUNS",
+    "nome": "Biblioteca - Vanessa",
+    "ramal": "42710"
+  },
+  {
+    "id": "276",
+    "setor": "CEP - GARANHUNS",
+    "nome": "CAS 01 - Camila",
+    "ramal": "42700"
+  },
+  {
+    "id": "277",
+    "setor": "CEP - GARANHUNS",
+    "nome": "CAS 02 - Sandna",
+    "ramal": "42701"
+  },
+  {
+    "id": "278",
+    "setor": "CEP - GARANHUNS",
+    "nome": "Comercial - Kelvin",
+    "ramal": "42703"
+  },
+  {
+    "id": "279",
+    "setor": "UEP-G",
+    "nome": "Coodenaçúo Pedagógica - Coodenaçúo Pedagógica - Leandro",
+    "ramal": "42711"
+  },
+  {
+    "id": "280",
+    "setor": "UEP-G",
+    "nome": "Coordenação - Secretaria - Carla",
+    "ramal": "42706"
+  },
+  {
+    "id": "281",
+    "setor": "CEP - GARANHUNS",
+    "nome": "Coordenação Pedagógica - Maisa",
+    "ramal": "42705"
+  },
+  {
+    "id": "282",
+    "setor": "CEP - GARANHUNS",
+    "nome": "Coordenação Pedagógica - Kedna",
+    "ramal": "42711"
+  },
+  {
+    "id": "283",
+    "setor": "CEP - GARANHUNS",
+    "nome": "Financeiro - Mucio",
+    "ramal": "42707"
+  },
+  {
+    "id": "284",
+    "setor": "UEP-G",
+    "nome": "Financeiro - Financeiro - Mâ┼íCIO",
+    "ramal": "42707"
+  },
+  {
+    "id": "285",
+    "setor": "UEP-G",
+    "nome": "Gerencia - Gerencia Garanhuns",
+    "ramal": "42708"
+  },
+  {
+    "id": "286",
+    "setor": "CEP - GARANHUNS",
+    "nome": "Gerncia - Dimas Freitas",
+    "ramal": "42708"
+  },
+  {
+    "id": "287",
+    "setor": "CEP - GARANHUNS",
+    "nome": "Secretaria - Francisneyde",
+    "ramal": "42706"
+  },
+  {
+    "id": "288",
+    "setor": "CEP - GARANHUNS",
+    "nome": "Secretaria - Gabriel",
+    "ramal": "42702"
+  },
+  {
+    "id": "289",
+    "setor": "CEP - PAULISTA",
+    "nome": "Biblioteca - CAS - Renata",
+    "ramal": "28265"
+  },
+  {
+    "id": "290",
+    "setor": "UEP-PA",
+    "nome": "CAS - CAS 01( PAULISTA)",
+    "ramal": "28290"
+  },
+  {
+    "id": "291",
+    "setor": "CEP - PAULISTA",
+    "nome": "CAS 01 - Secretaria - Mauricio",
+    "ramal": "28259"
+  },
+  {
+    "id": "292",
+    "setor": "CEP - PAULISTA",
+    "nome": "CAS 02 - Coordenação - Renata",
+    "ramal": "28261"
+  },
+  {
+    "id": "293",
+    "setor": "CEP - PAULISTA",
+    "nome": "Comercial - Financeiro - Thiago",
+    "ramal": "28264"
+  },
+  {
+    "id": "294",
+    "setor": "CEP - PAULISTA",
+    "nome": "Coordenadoria 01 - Coordenação - Karolina",
+    "ramal": "28258"
+  },
+  {
+    "id": "295",
+    "setor": "CEP - PAULISTA",
+    "nome": "Coordenadoria 02 - Comercial - Vanessa",
+    "ramal": "28262"
+  },
+  {
+    "id": "296",
+    "setor": "CEP - PAULISTA",
+    "nome": "Coordenadoria 03 - Secretaria - Sonia",
+    "ramal": "28272"
+  },
+  {
+    "id": "297",
+    "setor": "CEP - PAULISTA",
+    "nome": "Coordenadoria 04 - Coordenadoria - Daniela",
+    "ramal": "28279"
+  },
+  {
+    "id": "298",
+    "setor": "CEP - PAULISTA",
+    "nome": "Financeiro - Secretaria - Nivea",
+    "ramal": "28266"
+  },
+  {
+    "id": "299",
+    "setor": "CEP - PAULISTA",
+    "nome": "Gerncia - Gerncia - Edson",
+    "ramal": "28255"
+  },
+  {
+    "id": "300",
+    "setor": "UEP-PA",
+    "nome": "Secretaria - Rafaela Mendonca -Paulista",
+    "ramal": "28251"
+  },
+  {
+    "id": "301",
+    "setor": "CEP - PAULISTA",
+    "nome": "Secretaria 01 - CAS - Ruthianne",
+    "ramal": "28250"
+  },
+  {
+    "id": "302",
+    "setor": "CEP - PAULISTA",
+    "nome": "Secretaria 02 - Secretaria - Susy",
+    "ramal": "28267"
+  },
+  {
+    "id": "303",
+    "setor": "CEP - PAULISTA",
+    "nome": "Secretaria 03 - Coordenadoria - Neide",
+    "ramal": "28268"
+  },
+  {
+    "id": "304",
+    "setor": "CEP - PAULISTA",
+    "nome": "Secretaria 04 - Administraçúo - Cinthia",
+    "ramal": "28269"
+  },
+  {
+    "id": "305",
+    "setor": "CEP - PAULISTA",
+    "nome": "Telemarketing - Biblioteca - Ranyelle",
+    "ramal": "28263"
+  },
+  {
+    "id": "306",
+    "setor": "CEP - PETROLINA",
+    "nome": "Administrativo - Ana Galvao",
+    "ramal": "37627"
+  },
+  {
+    "id": "307",
+    "setor": "CEP - PETROLINA",
+    "nome": "Analista Comercial - Jose Pedro",
+    "ramal": "37604"
+  },
+  {
+    "id": "308",
+    "setor": "CEP - PETROLINA",
+    "nome": "Biblioteca - Jeinne Ferreira",
+    "ramal": "37611"
+  },
+  {
+    "id": "309",
+    "setor": "CEP - PETROLINA",
+    "nome": "CAS 01 - Geraldo Junior",
+    "ramal": "37602"
+  },
+  {
+    "id": "310",
+    "setor": "CEP - PETROLINA",
+    "nome": "CAS 02 - Hugo Nunes",
+    "ramal": "37603"
+  },
+  {
+    "id": "311",
+    "setor": "CEP - PETROLINA",
+    "nome": "CAS 03 - Marcos Junior",
+    "ramal": "37606"
+  },
+  {
+    "id": "312",
+    "setor": "CEP - PETROLINA",
+    "nome": "CAS 04 - Luciana Braga",
+    "ramal": "37626"
+  },
+  {
+    "id": "313",
+    "setor": "UEP-PE",
+    "nome": "Coordenação - Isabel Taciane- Coordenador",
+    "ramal": "37615"
+  },
+  {
+    "id": "314",
+    "setor": "CEP - PETROLINA",
+    "nome": "Coordenadoria 01 - Valdelucia Felix",
+    "ramal": "37608"
+  },
+  {
+    "id": "315",
+    "setor": "CEP - PETROLINA",
+    "nome": "Coordenadoria 02 - Irenice Nogueira",
+    "ramal": "37612"
+  },
+  {
+    "id": "316",
+    "setor": "CEP - PETROLINA",
+    "nome": "Coordenadoria 03 - Renata Machado",
+    "ramal": "37615"
+  },
+  {
+    "id": "317",
+    "setor": "CEP - PETROLINA",
+    "nome": "Faculdade - Roneide Gonzaga",
+    "ramal": "37609"
+  },
+  {
+    "id": "318",
+    "setor": "CEP - PETROLINA",
+    "nome": "Financeiro - Tacyleno Brandao",
+    "ramal": "37607"
+  },
+  {
+    "id": "319",
+    "setor": "UEP-PE",
+    "nome": "Gerencia - Sebastiúo Gomes - Gerencia (PETROLINA)",
+    "ramal": "37622"
+  },
+  {
+    "id": "320",
+    "setor": "CEP - PETROLINA",
+    "nome": "Gerncia - Sebastiao Gomes",
+    "ramal": "37622"
+  },
+  {
+    "id": "321",
+    "setor": "CEP - PETROLINA",
+    "nome": "Patrimonio - Paulo Luciano",
+    "ramal": "37610"
+  },
+  {
+    "id": "322",
+    "setor": "CEP - PETROLINA",
+    "nome": "Portaria",
+    "ramal": "37601"
+  },
+  {
+    "id": "323",
+    "setor": "CEP - PETROLINA",
+    "nome": "Secretaria 01 - Marcos Paulo",
+    "ramal": "37613"
+  },
+  {
+    "id": "324",
+    "setor": "CEP - PETROLINA",
+    "nome": "Secretaria 02 - Raphaelle Simoes",
+    "ramal": "37614"
+  },
+  {
+    "id": "325",
+    "setor": "PA - VITORIA",
+    "nome": "Biblioteca",
+    "ramal": "67612"
+  },
+  {
+    "id": "326",
+    "setor": "PA - VITORIA",
+    "nome": "CAS 01",
+    "ramal": "67601"
+  },
+  {
+    "id": "327",
+    "setor": "PA - VITORIA",
+    "nome": "CAS 02",
+    "ramal": "67611"
+  },
+  {
+    "id": "328",
+    "setor": "PA - VITORIA",
+    "nome": "Comercial",
+    "ramal": "67610"
+  },
+  {
+    "id": "329",
+    "setor": "PA - VITORIA",
+    "nome": "Coordenadoria Pedagógica",
+    "ramal": "67607"
+  },
+  {
+    "id": "330",
+    "setor": "PA - VITORIA",
+    "nome": "Coordenadoria Posto - Marcia Luz",
+    "ramal": "67602"
+  },
+  {
+    "id": "331",
+    "setor": "PA - VITORIA",
+    "nome": "Financeiro",
+    "ramal": "67605"
+  },
+  {
+    "id": "332",
+    "setor": "PA - VITORIA",
+    "nome": "RH",
+    "ramal": "67606"
+  },
+  {
+    "id": "333",
+    "setor": "PA - VITORIA",
+    "nome": "Secretaria",
+    "ramal": "67608"
+  },
+  {
+    "id": "334",
+    "setor": "UHT",
+    "nome": "┬6 Andar Da Faculdade - Cafeteria Fac",
+    "ramal": "5825"
+  },
+  {
+    "id": "335",
+    "setor": "UHT",
+    "nome": "Apoio Gerncia - Fabiana",
+    "ramal": "6700"
+  },
+  {
+    "id": "336",
+    "setor": "UHT",
+    "nome": "Coordenação - Alice Claudina",
+    "ramal": "6798"
+  },
+  {
+    "id": "337",
+    "setor": "UHT",
+    "nome": "Coordenação Empresas Pedag│gicas de Gastronomia - Elizabete Saboia",
+    "ramal": "6702"
+  },
+  {
+    "id": "338",
+    "setor": "UHT",
+    "nome": "Coordenadoria de Eventos Educacionais - Ana Paula",
+    "ramal": "6714"
+  },
+  {
+    "id": "339",
+    "setor": "UHT",
+    "nome": "Corrdenacao - Cordenaçúo UHT",
+    "ramal": "6715"
+  },
+  {
+    "id": "340",
+    "setor": "UHT",
+    "nome": "Custos - Karolayne Ellen",
+    "ramal": "6725"
+  },
+  {
+    "id": "341",
+    "setor": "UHT",
+    "nome": "Custos - Angela Tenorio",
+    "ramal": "6757"
+  },
+  {
+    "id": "342",
+    "setor": "UHT",
+    "nome": "Gerncia - Mercia Araujo",
+    "ramal": "6691"
+  },
+  {
+    "id": "343",
+    "setor": "UHT",
+    "nome": "Lanchonete - Lanchonete Escola",
+    "ramal": "6703"
+  },
+  {
+    "id": "344",
+    "setor": "UHT",
+    "nome": "Rouparia - Lucycleide",
+    "ramal": "6695"
+  },
+  {
+    "id": "345",
+    "setor": "UHT",
+    "nome": "Sala de Custos - Karine Lupicinio",
+    "ramal": "6693"
+  },
+  {
+    "id": "346",
+    "setor": "UHT",
+    "nome": "Sala dos Professores - Renata Machado",
+    "ramal": "6704"
+  },
+  {
+    "id": "347",
+    "setor": "UHT",
+    "nome": "Sala Nutricionistas - Fernanda - Eliane Sanches",
+    "ramal": "6739"
+  },
+  {
+    "id": "348",
+    "setor": "UHT",
+    "nome": "Secretaria - Edson",
+    "ramal": "6705"
+  },
+  {
+    "id": "349",
+    "setor": "UHT",
+    "nome": "Secretaria - Claudiomara",
+    "ramal": "6692"
+  },
+  {
+    "id": "350",
+    "setor": "UHT",
+    "nome": "Secretaria - Geilza UHT Secretaria",
+    "ramal": "2084"
+  },
+  {
+    "id": "351",
+    "setor": "UIP",
+    "nome": "Apoio Têcnico - Silvania",
+    "ramal": "6772"
+  },
+  {
+    "id": "352",
+    "setor": "UIP",
+    "nome": "Coordenação - Maria Eduarda",
+    "ramal": "6699"
+  },
+  {
+    "id": "353",
+    "setor": "UIP",
+    "nome": "Coordenação Pedag│gica - Viviane Costa",
+    "ramal": "6697"
+  },
+  {
+    "id": "354",
+    "setor": "UIP",
+    "nome": "Corrdenaçúo - Maxelandia (UIP)",
+    "ramal": "6791"
+  },
+  {
+    "id": "355",
+    "setor": "UIP",
+    "nome": "Espaco Estetica - Narda - Ana Ramos",
+    "ramal": "6821"
+  },
+  {
+    "id": "356",
+    "setor": "UIP",
+    "nome": "Gerncia - Marcela Angelo",
+    "ramal": "6685"
+  },
+  {
+    "id": "357",
+    "setor": "UIP",
+    "nome": "Salao Empresa - ëlida Walquária",
+    "ramal": "6688"
+  },
+  {
+    "id": "358",
+    "setor": "UIP",
+    "nome": "Salao Empresa - Cristiane Andreia",
+    "ramal": "6647"
+  },
+  {
+    "id": "359",
+    "setor": "UIP",
+    "nome": "Secretaria - Luciane - Rebeca",
+    "ramal": "6686"
+  },
+  {
+    "id": "360",
+    "setor": "UIS",
+    "nome": "Apoio Administrativo - Christiane Gonzaga",
+    "ramal": "6724"
+  },
+  {
+    "id": "361",
+    "setor": "UIS",
+    "nome": "Coordenadoria - Adrina & Francisca",
+    "ramal": "2044"
+  },
+  {
+    "id": "362",
+    "setor": "UIS",
+    "nome": "Coordenadoria - Mariana",
+    "ramal": "2046"
+  },
+  {
+    "id": "363",
+    "setor": "UIS",
+    "nome": "Gerncia - Leda Campos",
+    "ramal": "6721"
+  },
+  {
+    "id": "364",
+    "setor": "UIS",
+    "nome": "Portaria - UIS MONGERAL",
+    "ramal": "5835"
+  },
+  {
+    "id": "365",
+    "setor": "UIS",
+    "nome": "Secretaria - Gricia - Emerson",
+    "ramal": "6726"
+  },
+  {
+    "id": "366",
+    "setor": "UIS",
+    "nome": "Secretaria - Jaqueline - Lindemberg",
+    "ramal": "6716"
+  }
+]
