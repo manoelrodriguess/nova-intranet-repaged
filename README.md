@@ -30,6 +30,7 @@ JWT_ACCESS_SECRET=senha_segredo_de_acesso
 
 JWT_REFRESH_SECRET=senha_segredo_de_renovacao
 
+Abra o outro terminal na pasta do projeto e execute:
 
 cd backend
 
