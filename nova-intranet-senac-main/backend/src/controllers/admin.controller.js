@@ -120,8 +120,11 @@ export async function updateUser(req, res) {
     if (accessPermissions && accessColumn.startsWith('NULL') && accessPermissions.level !== 'nenhuma') {
       return res.status(503).json({ message: 'O banco precisa da migração de permissões antes de salvar novos acessos.' });
     }
-    const { email, name, password, cargo, sector_name, is_admin } = req.body;
+    const { chapa: requestedChapa, email, name, password, cargo, sector_name, is_admin } = req.body;
     const chapa = req.params.id;
+    if (requestedChapa !== undefined && (typeof requestedChapa !== 'string' || !requestedChapa.trim())) {
+      return res.status(400).json({ message: 'Informe uma chapa válida' });
+    }
     
     const [existingRows] = await db.query(
       `SELECT TOP 1 chapa, email, nome, cargo, unidade, is_admin, ${accessColumn} FROM Colaborador WHERE chapa = ?`,
@@ -133,9 +136,14 @@ export async function updateUser(req, res) {
     }
     
     const existing = existingRows[0];
+    const nextChapa = requestedChapa?.trim() ?? existing.chapa;
     const beforeValue = JSON.stringify(existing);
     const updates = [];
     const params = [];
+    if (nextChapa !== existing.chapa) {
+      updates.push('chapa = ?');
+      params.push(nextChapa);
+    }
     if (accessPermissions && !accessColumn.startsWith('NULL')) {
       updates.push('access_permissions_json = ?');
       params.push(JSON.stringify(accessPermissions));
@@ -143,7 +151,7 @@ export async function updateUser(req, res) {
     
     // Se email for fornecido, usar; senão manter o existente ou gerar um padrão
     if (email !== undefined) { 
-      const emailToUse = email && email.trim() ? email.trim() : existing.email || `${chapa}@intranet.local`;
+      const emailToUse = email && email.trim() ? email.trim() : existing.email || `${nextChapa}@intranet.local`;
       updates.push('email = ?'); 
       params.push(emailToUse); 
     }
@@ -165,18 +173,25 @@ export async function updateUser(req, res) {
     }
 
     params.push(chapa);
-    await db.query(`UPDATE colaborador SET ${updates.join(', ')} WHERE chapa = ?`, params);
+    const [result] = await db.query(
+      `UPDATE colaborador SET ${updates.join(', ')} WHERE chapa = ?;
+       SELECT @@ROWCOUNT AS affected_rows;`,
+      params
+    );
+    if (!result[0]?.affected_rows) {
+      return res.status(404).json({ message: 'Usuário não encontrado' });
+    }
 
     const [updatedRows] = await db.query(
       `SELECT TOP 1 chapa, email, nome AS name, cargo, unidade AS sector_name, is_admin, ${accessColumn} FROM colaborador WHERE chapa = ?`,
-      [chapa]
+      [nextChapa]
     );
 
     await auditLog(db, {
       userId: req.user?.chapa || null,
       action: 'update_user',
       entity: 'users',
-      entityId: chapa,
+      entityId: nextChapa,
       module: 'Admin Users',
       actionType: 'UPDATE',
       beforeValue,
@@ -188,6 +203,12 @@ export async function updateUser(req, res) {
     return res.json({ ok: true });
   } catch (err) {
     logger.error({ err }, 'updateUser error');
+    if (err.number === 2601 || err.number === 2627) {
+      return res.status(409).json({ message: 'A chapa ou o e-mail já está em uso' });
+    }
+    if (err.number === 547) {
+      return res.status(409).json({ message: 'O banco impediu a alteração por causa de registros vinculados ao usuário' });
+    }
     return res.status(500).json({ message: 'Erro ao atualizar usuário', error: err.message });
   }
 }

@@ -351,7 +351,7 @@ export default function AdminUsers({
         const updateData: any = {
           name: formData.name,
           sector_name: formData.sector_name || null,
-          chapa: formData.chapa || undefined,
+          chapa: formData.chapa,
           cargo,
           access_permissions: accessPermissions,
           is_admin: role === 'ADMIN' ? 1 : 0,
